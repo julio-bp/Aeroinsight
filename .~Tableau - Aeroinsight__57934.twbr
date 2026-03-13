@@ -1,0 +1,3479 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0109.0333                               -->
+<workbook original-version='18.1' source-build='2025.3.2 (20253.26.0109.0333)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <Extensions />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <_.fcp.VizExtensions.true...VizExtensions />
+    <_.fcp.VizExtensionsDupEncodingUUID.true...VizExtensionsDupEncodingUUID />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='num vuelos hora' inline='true' name='federated.0vcyhc50x6my8d11reyp40d2lfy5' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='num vuelos hora' name='textscan.1evsjww0ot0yf811lhgm60szybuc'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='num vuelos hora.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1evsjww0ot0yf811lhgm60szybuc' name='num vuelos hora.csv' table='[num vuelos hora#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='integer' name='hora' ordinal='0' />
+            <column datatype='integer' name='vuelos' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[num vuelos hora.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>hora</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[hora]</local-name>
+            <parent-name>[num vuelos hora.csv]</parent-name>
+            <remote-alias>hora</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vuelos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vuelos]</local-name>
+            <parent-name>[num vuelos hora.csv]</parent-name>
+            <remote-alias>vuelos</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='integer' name='[Hora (agrupación)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='0' formula='[hora]' peg='0' size='2.47' />
+      </column>
+      <column datatype='integer' name='[Vuelos (agrupación)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='2' formula='[vuelos]' peg='0' size='825' />
+      </column>
+      <column caption='num vuelos hora.csv' datatype='table' name='[__tableau_internal_object_id__].[num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43]' role='measure' type='quantitative' />
+      <column caption='Hora' datatype='integer' name='[hora]' role='measure' type='quantitative' />
+      <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_1ub6jbu1630q2s1ezm8op1pbypyh.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 11:28:34 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>hora</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[hora]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>hora</remote-alias>
+              <ordinal>0</ordinal>
+              <family>num vuelos hora.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vuelos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vuelos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vuelos</remote-alias>
+              <ordinal>1</ordinal>
+              <family>num vuelos hora.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='num vuelos hora.csv' id='num vuelos hora.csv_99096A5F3D2D4D3E9651BC084AF93B43'>
+            <properties context=''>
+              <relation connection='textscan.1evsjww0ot0yf811lhgm60szybuc' name='num vuelos hora.csv' table='[num vuelos hora#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='integer' name='hora' ordinal='0' />
+                  <column datatype='integer' name='vuelos' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='operaciones por pais' inline='true' name='federated.0sqcbqy1i2pxb61643d1u1xk2lq4' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='operaciones por pais' name='textscan.1vpheck11mnidw1daunv40b3ydlj'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='operaciones por pais.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1vpheck11mnidw1daunv40b3ydlj' name='operaciones por pais.csv' table='[operaciones por pais#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='country' ordinal='0' />
+            <column datatype='integer' name='vuelos' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[operaciones por pais.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>country</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[country]</local-name>
+            <parent-name>[operaciones por pais.csv]</parent-name>
+            <remote-alias>country</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vuelos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vuelos]</local-name>
+            <parent-name>[operaciones por pais.csv]</parent-name>
+            <remote-alias>vuelos</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='operaciones por pais.csv' datatype='table' name='[__tableau_internal_object_id__].[operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD]' role='measure' type='quantitative' />
+      <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_0v1gwvo0rz2rxh15d9s1o1goq3hj.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 11:42:39 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>country</remote-alias>
+              <ordinal>0</ordinal>
+              <family>operaciones por pais.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vuelos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vuelos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vuelos</remote-alias>
+              <ordinal>1</ordinal>
+              <family>operaciones por pais.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='operaciones por pais.csv' id='operaciones por pais.csv_9CCC215ADF1C408292EB735C94F234FD'>
+            <properties context=''>
+              <relation connection='textscan.1vpheck11mnidw1daunv40b3ydlj' name='operaciones por pais.csv' table='[operaciones por pais#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='country' ordinal='0' />
+                  <column datatype='integer' name='vuelos' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='frecuencia de rutas' inline='true' name='federated.1ucnps70rzdzcc14wxfud0kfrddq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='frecuencia de rutas' name='textscan.1esy8wb0z0ch7j15m7jb61we6ba2'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='frecuencia de rutas.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1esy8wb0z0ch7j15m7jb61we6ba2' name='frecuencia de rutas.csv' table='[frecuencia de rutas#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='origin' ordinal='0' />
+            <column datatype='string' name='destination' ordinal='1' />
+            <column datatype='integer' name='frecuencia' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[frecuencia de rutas.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>origin</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[origin]</local-name>
+            <parent-name>[frecuencia de rutas.csv]</parent-name>
+            <remote-alias>origin</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destination</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destination]</local-name>
+            <parent-name>[frecuencia de rutas.csv]</parent-name>
+            <remote-alias>destination</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>frecuencia</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[frecuencia]</local-name>
+            <parent-name>[frecuencia de rutas.csv]</parent-name>
+            <remote-alias>frecuencia</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Rutas' datatype='string' name='[Calculation_3981242123366400]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[origin] + &quot; - &quot; + [destination]' />
+      </column>
+      <column caption='frecuencia de rutas.csv' datatype='table' name='[__tableau_internal_object_id__].[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]' role='measure' type='quantitative' />
+      <column caption='Destination' datatype='string' name='[destination]' role='dimension' type='nominal' />
+      <column caption='Frecuencia' datatype='integer' name='[frecuencia]' role='measure' type='quantitative' />
+      <column caption='Origin' datatype='string' name='[origin]' role='dimension' type='nominal' />
+      <column-instance column='[Calculation_3981242123366400]' derivation='None' name='[none:Calculation_3981242123366400:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_1g5kgrs0pf9k7h1fdmlxh19ijc06.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 11:45:11 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>origin</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[origin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>origin</remote-alias>
+              <ordinal>0</ordinal>
+              <family>frecuencia de rutas.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>destination</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[destination]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>destination</remote-alias>
+              <ordinal>1</ordinal>
+              <family>frecuencia de rutas.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>frecuencia</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[frecuencia]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>frecuencia</remote-alias>
+              <ordinal>2</ordinal>
+              <family>frecuencia de rutas.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_3981242123366400:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;LEBL - LEMD&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;EGLL - LEMD&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;LEMD - LFPO&quot;</bucket>
+            </map>
+            <map to='#9c755f'>
+              <bucket>&quot;LPPT - LEMD&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;LIRF - LEMD&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;LSZH - LEMD&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;LFPO - LEMD&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;LEMD - EGLL&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;LEMD - LEBL&quot;</bucket>
+            </map>
+            <map to='#ff9da7'>
+              <bucket>&quot;LEMD - LIRF&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='frecuencia de rutas.csv' id='frecuencia de rutas.csv_7127F4510F8140C9A36461238B6FC77B'>
+            <properties context=''>
+              <relation connection='textscan.1esy8wb0z0ch7j15m7jb61we6ba2' name='frecuencia de rutas.csv' table='[frecuencia de rutas#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='origin' ordinal='0' />
+                  <column datatype='string' name='destination' ordinal='1' />
+                  <column datatype='integer' name='frecuencia' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='clasificacion rutas por categoria' inline='true' name='federated.0vt6eec1nh3vuw17vgr2w1wyk45h' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='clasificacion rutas por categoria' name='textscan.0vy5ni90o6e9qz18a0nz707fm11f'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='clasificacion rutas por categoria.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0vy5ni90o6e9qz18a0nz707fm11f' name='clasificacion rutas por categoria.csv' table='[clasificacion rutas por categoria#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='categoria_operativa' ordinal='0' />
+            <column datatype='integer' name='numero_rutas' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[clasificacion rutas por categoria.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>categoria_operativa</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[categoria_operativa]</local-name>
+            <parent-name>[clasificacion rutas por categoria.csv]</parent-name>
+            <remote-alias>categoria_operativa</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>numero_rutas</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[numero_rutas]</local-name>
+            <parent-name>[clasificacion rutas por categoria.csv]</parent-name>
+            <remote-alias>numero_rutas</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='clasificacion rutas por categoria.csv' datatype='table' name='[__tableau_internal_object_id__].[clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9]' role='measure' type='quantitative' />
+      <column caption='Categoria Operativa' datatype='string' name='[categoria_operativa]' role='dimension' type='nominal' />
+      <column caption='Numero Rutas' datatype='integer' name='[numero_rutas]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_0rb44qw0bzsf7o1dnbobq0yn00el.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 11:52:30 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>categoria_operativa</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[categoria_operativa]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>categoria_operativa</remote-alias>
+              <ordinal>0</ordinal>
+              <family>clasificacion rutas por categoria.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>numero_rutas</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[numero_rutas]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>numero_rutas</remote-alias>
+              <ordinal>1</ordinal>
+              <family>clasificacion rutas por categoria.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='clasificacion rutas por categoria.csv' id='clasificacion rutas por categoria.csv_A206154F95674DABBDE2125A6E15D9A9'>
+            <properties context=''>
+              <relation connection='textscan.0vy5ni90o6e9qz18a0nz707fm11f' name='clasificacion rutas por categoria.csv' table='[clasificacion rutas por categoria#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='categoria_operativa' ordinal='0' />
+                  <column datatype='integer' name='numero_rutas' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='top5 rutas a optimizar' inline='true' name='federated.0cv0t3o0o8dvj11dt2fjk0oz7gop' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='top5 rutas a optimizar' name='textscan.17h5wr40nxi0fh18btlpx1x1278q'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='top5 rutas a optimizar.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.17h5wr40nxi0fh18btlpx1x1278q' name='top5 rutas a optimizar.csv' table='[top5 rutas a optimizar#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='origin' ordinal='0' />
+            <column datatype='string' name='destination' ordinal='1' />
+            <column datatype='string' name='ruta' ordinal='2' />
+            <column datatype='integer' name='vuelos_ruta' ordinal='3' />
+            <column datatype='string' name='retraso_medio_horas' ordinal='4' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>origin</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[origin]</local-name>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias>origin</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>destination</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[destination]</local-name>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias>destination</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ruta</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ruta]</local-name>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias>ruta</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vuelos_ruta</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vuelos_ruta]</local-name>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias>vuelos_ruta</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>retraso_medio_horas</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[retraso_medio_horas]</local-name>
+            <parent-name>[top5 rutas a optimizar.csv]</parent-name>
+            <remote-alias>retraso_medio_horas</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='top5 rutas a optimizar.csv' datatype='table' name='[__tableau_internal_object_id__].[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]' role='measure' type='quantitative' />
+      <column caption='Destination' datatype='string' name='[destination]' role='dimension' type='nominal' />
+      <column caption='Origin' datatype='string' name='[origin]' role='dimension' type='nominal' />
+      <column caption='Retraso Medio Horas' datatype='real' datatype-customized='true' name='[retraso_medio_horas]' role='dimension' type='ordinal' />
+      <column caption='Ruta' datatype='string' name='[ruta]' role='dimension' type='nominal' />
+      <column caption='Vuelos Ruta' datatype='integer' name='[vuelos_ruta]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_1l7omlb0412w9q17nlh6211xm1rb.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 12:15:42 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>origin</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[origin]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>origin</remote-alias>
+              <ordinal>0</ordinal>
+              <family>top5 rutas a optimizar.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>destination</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[destination]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>destination</remote-alias>
+              <ordinal>1</ordinal>
+              <family>top5 rutas a optimizar.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ruta</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ruta]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ruta</remote-alias>
+              <ordinal>2</ordinal>
+              <family>top5 rutas a optimizar.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vuelos_ruta</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vuelos_ruta]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vuelos_ruta</remote-alias>
+              <ordinal>3</ordinal>
+              <family>top5 rutas a optimizar.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>retraso_medio_horas</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[retraso_medio_horas]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>retraso_medio_horas</remote-alias>
+              <ordinal>4</ordinal>
+              <family>top5 rutas a optimizar.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='top5 rutas a optimizar.csv' id='top5 rutas a optimizar.csv_2AB8E4E948BC4D24BE95A713AD1DEDEC'>
+            <properties context=''>
+              <relation connection='textscan.17h5wr40nxi0fh18btlpx1x1278q' name='top5 rutas a optimizar.csv' table='[top5 rutas a optimizar#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='origin' ordinal='0' />
+                  <column datatype='string' name='destination' ordinal='1' />
+                  <column datatype='string' name='ruta' ordinal='2' />
+                  <column datatype='integer' name='vuelos_ruta' ordinal='3' />
+                  <column datatype='string' name='retraso_medio_horas' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='estacionalidad de retrasos' inline='true' name='federated.11knthm1sgo83v161m61c07oiply' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='estacionalidad de retrasos' name='textscan.0d8xo6v1scyqpz10fmjzx0ekd67z'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='estacionalidad de retrasos.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0d8xo6v1scyqpz10fmjzx0ekd67z' name='estacionalidad de retrasos.csv' table='[estacionalidad de retrasos#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='season' ordinal='0' />
+            <column datatype='string' name='retraso_total_horas' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[estacionalidad de retrasos.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[estacionalidad de retrasos.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>retraso_total_horas</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[retraso_total_horas]</local-name>
+            <parent-name>[estacionalidad de retrasos.csv]</parent-name>
+            <remote-alias>retraso_total_horas</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='estacionalidad de retrasos.csv' datatype='table' name='[__tableau_internal_object_id__].[estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6]' role='measure' type='quantitative' />
+      <column caption='Retraso Total Horas' datatype='real' datatype-customized='true' name='[retraso_total_horas]' role='dimension' type='ordinal' />
+      <column caption='Season' datatype='string' name='[season]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_0pbnk1k002pce61cfl20e1yf5gyi.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 12:43:36 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>season</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[season]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>season</remote-alias>
+              <ordinal>0</ordinal>
+              <family>estacionalidad de retrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>retraso_total_horas</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[retraso_total_horas]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>retraso_total_horas</remote-alias>
+              <ordinal>1</ordinal>
+              <family>estacionalidad de retrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='estacionalidad de retrasos.csv' id='estacionalidad de retrasos.csv_4BE1A791FF4249549ACE95632BB375D6'>
+            <properties context=''>
+              <relation connection='textscan.0d8xo6v1scyqpz10fmjzx0ekd67z' name='estacionalidad de retrasos.csv' table='[estacionalidad de retrasos#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='season' ordinal='0' />
+                  <column datatype='string' name='retraso_total_horas' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='disfribucion vuelos por temporada' inline='true' name='federated.178l1hx1pbk3df19140as1y7qvx9' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='disfribucion vuelos por temporada' name='textscan.0gnr9kz18slqw811wmxl80ymqsta'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='disfribucion vuelos por temporada.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0gnr9kz18slqw811wmxl80ymqsta' name='disfribucion vuelos por temporada.csv' table='[disfribucion vuelos por temporada#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='temporada' ordinal='0' />
+            <column datatype='integer' name='vuelos' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[disfribucion vuelos por temporada.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>temporada</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[temporada]</local-name>
+            <parent-name>[disfribucion vuelos por temporada.csv]</parent-name>
+            <remote-alias>temporada</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vuelos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vuelos]</local-name>
+            <parent-name>[disfribucion vuelos por temporada.csv]</parent-name>
+            <remote-alias>vuelos</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='disfribucion vuelos por temporada.csv' datatype='table' name='[__tableau_internal_object_id__].[disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1]' role='measure' type='quantitative' />
+      <column caption='Temporada' datatype='string' name='[temporada]' role='dimension' type='nominal' />
+      <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_0dx14wu1wn0cqi1ejvf4z0g0cx8b.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 01:31:16 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>temporada</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[temporada]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>temporada</remote-alias>
+              <ordinal>0</ordinal>
+              <family>disfribucion vuelos por temporada.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vuelos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vuelos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vuelos</remote-alias>
+              <ordinal>1</ordinal>
+              <family>disfribucion vuelos por temporada.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='disfribucion vuelos por temporada.csv' id='disfribucion vuelos por temporada.csv_B2EA2EBC47C84600B9A5E39D612970A1'>
+            <properties context=''>
+              <relation connection='textscan.0gnr9kz18slqw811wmxl80ymqsta' name='disfribucion vuelos por temporada.csv' table='[disfribucion vuelos por temporada#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='temporada' ordinal='0' />
+                  <column datatype='integer' name='vuelos' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='num vuelos por num de mes' inline='true' name='federated.1dl1dna1l4pn8f1ccec690kj1tzc' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='num vuelos por num de mes' name='textscan.17crr781fqh6qc1043v940d5ke2v'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='num vuelos por num de mes.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.17crr781fqh6qc1043v940d5ke2v' name='num vuelos por num de mes.csv' table='[num vuelos por num de mes#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='integer' name='mes' ordinal='0' />
+            <column datatype='integer' name='vuelos_iberia' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[num vuelos por num de mes.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>mes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[mes]</local-name>
+            <parent-name>[num vuelos por num de mes.csv]</parent-name>
+            <remote-alias>mes</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>vuelos_iberia</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[vuelos_iberia]</local-name>
+            <parent-name>[num vuelos por num de mes.csv]</parent-name>
+            <remote-alias>vuelos_iberia</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='num vuelos por num de mes.csv' datatype='table' name='[__tableau_internal_object_id__].[num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8]' role='measure' type='quantitative' />
+      <column caption='Mes' datatype='integer' name='[mes]' role='dimension' type='ordinal'>
+        <aliases>
+          <alias key='1' value='Enero' />
+          <alias key='2' value='Febrero' />
+          <alias key='3' value='Marzo' />
+          <alias key='4' value='Abil' />
+          <alias key='5' value='Mayo' />
+          <alias key='6' value='Junio' />
+          <alias key='7' value='Julio' />
+          <alias key='8' value='Agosto' />
+          <alias key='9' value='Septiembre' />
+          <alias key='10' value='Octubre' />
+          <alias key='11' value='Noviembre' />
+          <alias key='12' value='Diciembre' />
+        </aliases>
+      </column>
+      <column caption='Vuelos Iberia' datatype='integer' name='[vuelos_iberia]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_1br43660fmi2g11fcrxwf0qode0y.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 02:48:52 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>mes</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[mes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>mes</remote-alias>
+              <ordinal>0</ordinal>
+              <family>num vuelos por num de mes.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>vuelos_iberia</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[vuelos_iberia]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>vuelos_iberia</remote-alias>
+              <ordinal>1</ordinal>
+              <family>num vuelos por num de mes.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='num vuelos por num de mes.csv' id='num vuelos por num de mes.csv_13F8D33D85EB4F8499ADE86350566CF8'>
+            <properties context=''>
+              <relation connection='textscan.17crr781fqh6qc1043v940d5ke2v' name='num vuelos por num de mes.csv' table='[num vuelos por num de mes#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='integer' name='mes' ordinal='0' />
+                  <column datatype='integer' name='vuelos_iberia' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='OKtop5retrasos' inline='true' name='federated.0luz1ym0uj2za812tovpc07wxa0k' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='OKtop5retrasos' name='textscan.1w9edgz1an0i32141iyve016n8ca'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='OKtop5retrasos.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1w9edgz1an0i32141iyve016n8ca' name='OKtop5retrasos.csv' table='[OKtop5retrasos#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='APT_ICAO' ordinal='0' />
+            <column datatype='integer' name='minutos_retraso' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[OKtop5retrasos.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>APT_ICAO</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[APT_ICAO]</local-name>
+            <parent-name>[OKtop5retrasos.csv]</parent-name>
+            <remote-alias>APT_ICAO</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>minutos_retraso</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[minutos_retraso]</local-name>
+            <parent-name>[OKtop5retrasos.csv]</parent-name>
+            <remote-alias>minutos_retraso</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Aeropuerto' datatype='string' name='[APT_ICAO]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;EGKK&quot;' value='EGKK (Gatwik)' />
+          <alias key='&quot;EGLL&quot;' value='  EGLL      (Heathrow)' />
+          <alias key='&quot;EHAM&quot;' value='EHAM (Amsterdam)' />
+          <alias key='&quot;LGAV&quot;' value='LGAV (Atenas)' />
+          <alias key='&quot;LPPT&quot;' value=' LPPT (Atenas)' />
+        </aliases>
+      </column>
+      <column datatype='integer' name='[Minutos Retraso (agrupación)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='5' formula='[minutos_retraso]' peg='0' size='101708' />
+      </column>
+      <column caption='OKtop5retrasos.csv' datatype='table' name='[__tableau_internal_object_id__].[OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3]' role='measure' type='quantitative' />
+      <column caption='Minutos Retraso' datatype='integer' name='[minutos_retraso]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_02dna7x1hm4wio19jfwky0hr3j9k.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 08:39:28 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>APT_ICAO</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[APT_ICAO]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>APT_ICAO</remote-alias>
+              <ordinal>0</ordinal>
+              <family>OKtop5retrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>minutos_retraso</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[minutos_retraso]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>minutos_retraso</remote-alias>
+              <ordinal>1</ordinal>
+              <family>OKtop5retrasos.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='OKtop5retrasos.csv' id='OKtop5retrasos.csv_A2389BE0982548B5BA524F04438D58C3'>
+            <properties context=''>
+              <relation connection='textscan.1w9edgz1an0i32141iyve016n8ca' name='OKtop5retrasos.csv' table='[OKtop5retrasos#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='APT_ICAO' ordinal='0' />
+                  <column datatype='integer' name='minutos_retraso' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='OKestacionalidad' inline='true' name='federated.057jaqx1qwwxc51eqtioh0fwjihu' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='OKestacionalidad' name='textscan.0b86qt81awyo0g1gkbe9m0h18437'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='OKestacionalidad.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0b86qt81awyo0g1gkbe9m0h18437' name='OKestacionalidad.csv' table='[OKestacionalidad#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='season' ordinal='0' />
+            <column datatype='string' name='retraso_total_horas' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[OKestacionalidad.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>season</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[season]</local-name>
+            <parent-name>[OKestacionalidad.csv]</parent-name>
+            <remote-alias>season</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>retraso_total_horas</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[retraso_total_horas]</local-name>
+            <parent-name>[OKestacionalidad.csv]</parent-name>
+            <remote-alias>retraso_total_horas</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='OKestacionalidad.csv' datatype='table' name='[__tableau_internal_object_id__].[OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A]' role='measure' type='quantitative' />
+      <column aggregation='CountD' caption='Retraso Total Horas' datatype='integer' datatype-customized='true' name='[retraso_total_horas]' role='dimension' type='quantitative' />
+      <column caption='Season' datatype='string' name='[season]' role='dimension' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_19st4sr1uc3hb3188bzsc1elxamf.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 08:43:43 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>season</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[season]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>season</remote-alias>
+              <ordinal>0</ordinal>
+              <family>OKestacionalidad.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>retraso_total_horas</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[retraso_total_horas]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>retraso_total_horas</remote-alias>
+              <ordinal>1</ordinal>
+              <family>OKestacionalidad.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='OKestacionalidad.csv' id='OKestacionalidad.csv_AB0A1B9E96FD45D598A117DF7549611A'>
+            <properties context=''>
+              <relation connection='textscan.0b86qt81awyo0g1gkbe9m0h18437' name='OKestacionalidad.csv' table='[OKestacionalidad#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='season' ordinal='0' />
+                  <column datatype='string' name='retraso_total_horas' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='OKcausasRetrasos' inline='true' name='federated.0fvnv2s0deqvw71c5yf9g0r6lehl' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='OKcausasRetrasos' name='textscan.0fpx6pt18dmct7154mxpe1viqydq'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='OKcausasRetrasos.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0fpx6pt18dmct7154mxpe1viqydq' name='OKcausasRetrasos.csv' table='[OKcausasRetrasos#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES'>
+            <column datatype='string' name='APT_ICAO' ordinal='0' />
+            <column datatype='string' name='ATC' ordinal='1' />
+            <column datatype='string' name='Aerolinea' ordinal='2' />
+            <column datatype='string' name='Clima' ordinal='3' />
+            <column datatype='string' name='Aeropuerto' ordinal='4' />
+            <column datatype='string' name='Network' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>APT_ICAO</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[APT_ICAO]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>APT_ICAO</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ATC</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ATC]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>ATC</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aerolinea</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Aerolinea]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>Aerolinea</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Clima</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Clima]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>Clima</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Aeropuerto</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Aeropuerto]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>Aeropuerto</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Network</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Network]</local-name>
+            <parent-name>[OKcausasRetrasos.csv]</parent-name>
+            <remote-alias>Network</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Apt Icao' datatype='string' name='[APT_ICAO]' role='dimension' type='nominal' />
+      <column datatype='real' datatype-customized='true' name='[ATC]' role='measure' type='quantitative' />
+      <column datatype='real' datatype-customized='true' name='[Aerolinea]' role='measure' type='quantitative' />
+      <column datatype='real' datatype-customized='true' name='[Aeropuerto]' role='measure' type='quantitative' />
+      <column datatype='real' datatype-customized='true' name='[Clima]' role='measure' type='quantitative' />
+      <column datatype='real' datatype-customized='true' name='[Network]' role='measure' type='quantitative' />
+      <column caption='OKcausasRetrasos.csv' datatype='table' name='[__tableau_internal_object_id__].[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[ATC]' derivation='Sum' name='[sum:ATC:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Aerolinea]' derivation='Sum' name='[sum:Aerolinea:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Aeropuerto]' derivation='Sum' name='[sum:Aeropuerto:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Clima]' derivation='Sum' name='[sum:Clima:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Network]' derivation='Sum' name='[sum:Network:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_16yb5w30njnarv13hhwjk0ont00j.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/12/2026 08:55:30 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>APT_ICAO</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[APT_ICAO]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>APT_ICAO</remote-alias>
+              <ordinal>0</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ATC</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ATC]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ATC</remote-alias>
+              <ordinal>1</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aerolinea</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Aerolinea]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aerolinea</remote-alias>
+              <ordinal>2</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Clima</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Clima]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Clima</remote-alias>
+              <ordinal>3</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Aeropuerto</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Aeropuerto]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Aeropuerto</remote-alias>
+              <ordinal>4</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Network</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Network]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Network</remote-alias>
+              <ordinal>5</ordinal>
+              <family>OKcausasRetrasos.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[__tableau_internal_object_id__].[cnt:OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:ATC:qk]&quot;</bucket>
+            </map>
+            <map to='#76b7b2'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Aeropuerto:qk]&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Network:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Aerolinea:qk]&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Clima:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='OKcausasRetrasos.csv' id='OKcausasRetrasos.csv_D54E08826D3D4E47AE012BA4B99A0922'>
+            <properties context=''>
+              <relation connection='textscan.0fpx6pt18dmct7154mxpe1viqydq' name='OKcausasRetrasos.csv' table='[OKcausasRetrasos#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES'>
+                  <column datatype='string' name='APT_ICAO' ordinal='0' />
+                  <column datatype='string' name='ATC' ordinal='1' />
+                  <column datatype='string' name='Aerolinea' ordinal='2' />
+                  <column datatype='string' name='Clima' ordinal='3' />
+                  <column datatype='string' name='Aeropuerto' ordinal='4' />
+                  <column datatype='string' name='Network' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='MAPA' inline='true' name='federated.02lklgb1wdn9zt1asay260tvr8xb' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='MAPA' name='textscan.12i645r040hurf10l8zbt0otfx3b'>
+            <connection class='textscan' directory='/Users/jbp/Desktop/IRONHACK/AEROINSIGHTS/csv - tableau' filename='MAPA.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.12i645r040hurf10l8zbt0otfx3b' name='MAPA.csv' table='[MAPA#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_ES' separator=','>
+            <column datatype='string' name='aeropuerto' ordinal='0' />
+            <column datatype='string' name='latitud' ordinal='1' />
+            <column datatype='string' name='longitud' ordinal='2' />
+            <column datatype='integer' name='orden' ordinal='3' />
+            <column datatype='integer' name='num_vuelos' ordinal='4' />
+            <column datatype='string' name='ruta' ordinal='5' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_ES&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>aeropuerto</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[aeropuerto]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>aeropuerto</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>latitud</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[latitud]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>latitud</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>longitud</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[longitud]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>longitud</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>orden</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[orden]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>orden</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>num_vuelos</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[num_vuelos]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>num_vuelos</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ruta</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ruta]</local-name>
+            <parent-name>[MAPA.csv]</parent-name>
+            <remote-alias>ruta</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='MAPA.csv' datatype='table' name='[__tableau_internal_object_id__].[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]' role='measure' type='quantitative' />
+      <column aggregation='Avg' datatype='real' datatype-customized='true' name='[latitud]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' datatype='real' datatype-customized='true' name='[longitud]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='/var/folders/p5/k72mxyjd6fq22gzlrpbtzhz40000gn/T/tableau-temp/#TableauTemp_0uq19gi1n62fjf1ftt1k414pary5.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='03/13/2026 12:39:58 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>aeropuerto</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[aeropuerto]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>aeropuerto</remote-alias>
+              <ordinal>0</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>latitud</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[latitud]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>latitud</remote-alias>
+              <ordinal>1</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>longitud</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[longitud]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>longitud</remote-alias>
+              <ordinal>2</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>orden</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[orden]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>orden</remote-alias>
+              <ordinal>3</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>num_vuelos</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[num_vuelos]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>num_vuelos</remote-alias>
+              <ordinal>4</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ruta</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ruta]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ruta</remote-alias>
+              <ordinal>5</ordinal>
+              <family>MAPA.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <date-options start-of-week='monday' />
+      <object-graph>
+        <objects>
+          <object caption='MAPA.csv' id='MAPA.csv_A2A598F064C1401EAA628B990AA6B5B0'>
+            <properties context=''>
+              <relation connection='textscan.12i645r040hurf10l8zbt0otfx3b' name='MAPA.csv' table='[MAPA#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_ES' separator=','>
+                  <column datatype='string' name='aeropuerto' ordinal='0' />
+                  <column datatype='string' name='latitud' ordinal='1' />
+                  <column datatype='string' name='longitud' ordinal='2' />
+                  <column datatype='integer' name='orden' ordinal='3' />
+                  <column datatype='integer' name='num_vuelos' ordinal='4' />
+                  <column datatype='string' name='ruta' ordinal='5' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <action caption='Filtro 1 (generado)' name='[Action1_93B87327E34243969F2DEC950E3FC32B]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='05 - Aeropuertos y retrasos' type='sheet' worksheet='Causas retraso' />
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='05 - Aeropuertos y retrasos' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='Causas retraso'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Principales causas de retraso</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='OKcausasRetrasos' name='federated.0fvnv2s0deqvw71c5yf9g0r6lehl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0fvnv2s0deqvw71c5yf9g0r6lehl'>
+            <column caption='Apt Icao' datatype='string' name='[APT_ICAO]' role='dimension' type='nominal' />
+            <column datatype='real' datatype-customized='true' name='[ATC]' role='measure' type='quantitative' />
+            <column datatype='real' datatype-customized='true' name='[Aerolinea]' role='measure' type='quantitative' />
+            <column datatype='real' datatype-customized='true' name='[Aeropuerto]' role='measure' type='quantitative' />
+            <column datatype='real' datatype-customized='true' name='[Clima]' role='measure' type='quantitative' />
+            <column datatype='real' datatype-customized='true' name='[Network]' role='measure' type='quantitative' />
+            <column-instance column='[APT_ICAO]' derivation='None' name='[none:APT_ICAO:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ATC]' derivation='Sum' name='[sum:ATC:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Aerolinea]' derivation='Sum' name='[sum:Aerolinea:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Aeropuerto]' derivation='Sum' name='[sum:Aeropuerto:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Clima]' derivation='Sum' name='[sum:Clima:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Network]' derivation='Sum' name='[sum:Network:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Aerolinea:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Aeropuerto:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:ATC:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Clima:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[sum:Network:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[Multiple Values]</rows>
+        <cols>[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[none:APT_ICAO:nk]</cols>
+      </table>
+      <simple-id uuid='{B51C7055-E026-493B-B7A6-6401E302B930}' />
+    </worksheet>
+    <worksheet name='Distribución horaria de vuelos'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Distribución horaria de vuelos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='num vuelos hora' name='federated.0vcyhc50x6my8d11reyp40d2lfy5' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0vcyhc50x6my8d11reyp40d2lfy5'>
+            <column caption='Hora' datatype='integer' name='[hora]' role='measure' type='quantitative' />
+            <column-instance column='[hora]' derivation='None' name='[none:hora:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[vuelos]' derivation='Sum' name='[sum:vuelos:qk]' pivot='key' type='quantitative' />
+            <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.6811602115631104' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0vcyhc50x6my8d11reyp40d2lfy5].[sum:vuelos:qk]</rows>
+        <cols>[federated.0vcyhc50x6my8d11reyp40d2lfy5].[none:hora:ok]</cols>
+        <show-full-range>
+          <column>[federated.0vcyhc50x6my8d11reyp40d2lfy5].[Vuelos (agrupación)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{88BD16FF-9ACA-48F8-97A0-83A88B9505E6}' />
+    </worksheet>
+    <worksheet name='Estacionalidad'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Estacionalidad de retrasos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='OKestacionalidad' name='federated.057jaqx1qwwxc51eqtioh0fwjihu' />
+          </datasources>
+          <datasource-dependencies datasource='federated.057jaqx1qwwxc51eqtioh0fwjihu'>
+            <column-instance column='[season]' derivation='None' name='[none:season:nk]' pivot='key' type='nominal' />
+            <column aggregation='CountD' caption='Retraso Total Horas' datatype='integer' datatype-customized='true' name='[retraso_total_horas]' role='dimension' type='quantitative' />
+            <column caption='Season' datatype='string' name='[season]' role='dimension' type='nominal' />
+            <column-instance column='[retraso_total_horas]' derivation='Sum' name='[sum:retraso_total_horas:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <_.fcp.VizExtensions.false...mark class='Automatic' />
+            <_.fcp.VizExtensions.true...mark class='VizExtension' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <_.fcp.VizExtensions.true...add-in add-in-id='com.ladataviz.extension.donut' extension-url='https://partner-extensions.tableauusercontent.com/viz/ladataviz/all/donut.html' extension-version='1.0.0' instance-id='65A761E5A9BB42638A23153B4B44E140'>
+              <instance-settings />
+              <type-settings>
+                <worksheet />
+              </type-settings>
+            </_.fcp.VizExtensions.true...add-in>
+            <encodings>
+              <_.fcp.VizExtensions.false...lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{9F9AF221-D7DA-46BB-B3B8-14F437746E60}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[none:season:nk]' />
+              <_.fcp.VizExtensions.true...custom _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{9F9AF221-D7DA-46BB-B3B8-14F437746E60}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[none:season:nk]' custom-type-name='sections' />
+              <_.fcp.VizExtensions.false...lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{0FDD351E-3C2A-4E31-A01A-3068BD70250A}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[sum:retraso_total_horas:qk]' />
+              <_.fcp.VizExtensions.true...custom _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{0FDD351E-3C2A-4E31-A01A-3068BD70250A}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[sum:retraso_total_horas:qk]' custom-type-name='values' />
+              <_.fcp.VizExtensions.false...lod _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{D647AF5C-102C-4B0F-B633-6F2851D1293A}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[none:season:nk]' />
+              <_.fcp.VizExtensions.true...custom _.fcp.VizExtensionsDupEncodingUUID.true...encoding-id='{D647AF5C-102C-4B0F-B633-6F2851D1293A}' column='[federated.057jaqx1qwwxc51eqtioh0fwjihu].[none:season:nk]' custom-type-name='color' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.7251380681991577' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9CE0B41A-8F32-4270-A640-FA7A0D47B2F9}' />
+    </worksheet>
+    <worksheet name='Mapa optimizar'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='MAPA' name='federated.02lklgb1wdn9zt1asay260tvr8xb' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.02lklgb1wdn9zt1asay260tvr8xb'>
+            <column datatype='string' name='[aeropuerto]' role='dimension' type='nominal' />
+            <column-instance column='[latitud]' derivation='Avg' name='[avg:latitud:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[longitud]' derivation='Avg' name='[avg:longitud:qk]' pivot='key' type='quantitative' />
+            <column aggregation='Avg' datatype='real' datatype-customized='true' name='[latitud]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+            <column aggregation='Avg' datatype='real' datatype-customized='true' name='[longitud]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+            <column-instance column='[aeropuerto]' derivation='None' name='[none:aeropuerto:nk]' pivot='key' type='nominal' />
+            <column-instance column='[orden]' derivation='None' name='[none:orden:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ruta]' derivation='None' name='[none:ruta:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[orden]' role='measure' type='quantitative' />
+            <column datatype='string' name='[ruta]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.02lklgb1wdn9zt1asay260tvr8xb].[avg:longitud:qk]' field-type='quantitative' max='1262156.1583177382' min='-2472552.1767172124' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.02lklgb1wdn9zt1asay260tvr8xb].[avg:latitud:qk]' field-type='quantitative' max='7008562.8026803266' min='4274016.3841434401' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <path column='[federated.02lklgb1wdn9zt1asay260tvr8xb].[none:orden:qk]' />
+              <text column='[federated.02lklgb1wdn9zt1asay260tvr8xb].[none:aeropuerto:nk]' />
+              <lod column='[federated.02lklgb1wdn9zt1asay260tvr8xb].[none:ruta:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.02lklgb1wdn9zt1asay260tvr8xb].[avg:latitud:qk]</rows>
+        <cols>[federated.02lklgb1wdn9zt1asay260tvr8xb].[avg:longitud:qk]</cols>
+      </table>
+      <simple-id uuid='{67900C11-39C4-4C91-BADB-7FE97B5A04B5}' />
+    </worksheet>
+    <worksheet name='Paises'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Principales paises en los que Iberia opera</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='operaciones por pais' name='federated.0sqcbqy1i2pxb61643d1u1xk2lq4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0sqcbqy1i2pxb61643d1u1xk2lq4'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[vuelos]' derivation='Sum' name='[sum:vuelos:qk]' pivot='key' type='quantitative' />
+            <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[none:country:nk]' direction='DESC' using='[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[sum:vuelos:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[none:country:nk]</rows>
+        <cols>[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[sum:vuelos:qk]</cols>
+      </table>
+      <simple-id uuid='{B6BB7424-14FB-48DB-B316-73070CEE613D}' />
+    </worksheet>
+    <worksheet name='Paises (2)'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Principales paises en los que Iberia opera</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='operaciones por pais' name='federated.0sqcbqy1i2pxb61643d1u1xk2lq4' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0sqcbqy1i2pxb61643d1u1xk2lq4'>
+            <column caption='Country' datatype='string' name='[country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column-instance column='[country]' derivation='None' name='[none:country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[vuelos]' derivation='Sum' name='[sum:vuelos:qk]' pivot='key' type='quantitative' />
+            <column caption='Vuelos' datatype='integer' name='[vuelos]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[none:country:nk]' direction='DESC' using='[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[sum:vuelos:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Multipolygon' />
+            <encodings>
+              <geometry column='[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[sum:vuelos:qk]</rows>
+        <cols>[federated.0sqcbqy1i2pxb61643d1u1xk2lq4].[none:country:nk]</cols>
+      </table>
+      <simple-id uuid='{A3DFC442-351E-4501-BD36-105FFF40ECD7}' />
+    </worksheet>
+    <worksheet name='frecuencia rutas'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Rutas con mayor frecuencia de vuelos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='frecuencia de rutas' name='federated.1ucnps70rzdzcc14wxfud0kfrddq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1ucnps70rzdzcc14wxfud0kfrddq'>
+            <column caption='Rutas' datatype='string' name='[Calculation_3981242123366400]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='[origin] + &quot; - &quot; + [destination]' />
+            </column>
+            <column caption='Destination' datatype='string' name='[destination]' role='dimension' type='nominal' />
+            <column caption='Frecuencia' datatype='integer' name='[frecuencia]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_3981242123366400]' derivation='None' name='[none:Calculation_3981242123366400:nk]' pivot='key' type='nominal' />
+            <column caption='Origin' datatype='string' name='[origin]' role='dimension' type='nominal' />
+            <column-instance column='[frecuencia]' derivation='Sum' name='[sum:frecuencia:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]' direction='DESC' using='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[sum:frecuencia:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1ucnps70rzdzcc14wxfud0kfrddq].[sum:frecuencia:qk]</rows>
+        <cols>[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]</cols>
+      </table>
+      <simple-id uuid='{0226A9DE-FA2B-4D91-B059-C62DC4FE00FF}' />
+    </worksheet>
+    <worksheet name='top5 aeropuertos'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Top 5 aeropuertos con más retrasos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='OKtop5retrasos' name='federated.0luz1ym0uj2za812tovpc07wxa0k' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0luz1ym0uj2za812tovpc07wxa0k'>
+            <column caption='Aeropuerto' datatype='string' name='[APT_ICAO]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='&quot;EGKK&quot;' value='EGKK (Gatwik)' />
+                <alias key='&quot;EGLL&quot;' value='  EGLL      (Heathrow)' />
+                <alias key='&quot;EHAM&quot;' value='EHAM (Amsterdam)' />
+                <alias key='&quot;LGAV&quot;' value='LGAV (Atenas)' />
+                <alias key='&quot;LPPT&quot;' value=' LPPT (Atenas)' />
+              </aliases>
+            </column>
+            <column caption='Minutos Retraso' datatype='integer' name='[minutos_retraso]' role='measure' type='quantitative' />
+            <column-instance column='[APT_ICAO]' derivation='None' name='[none:APT_ICAO:nk]' pivot='key' type='nominal' />
+            <column-instance column='[minutos_retraso]' derivation='Sum' name='[sum:minutos_retraso:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0luz1ym0uj2za812tovpc07wxa0k].[none:APT_ICAO:nk]' direction='DESC' using='[federated.0luz1ym0uj2za812tovpc07wxa0k].[sum:minutos_retraso:qk]' />
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0luz1ym0uj2za812tovpc07wxa0k].[sum:minutos_retraso:qk]</rows>
+        <cols>[federated.0luz1ym0uj2za812tovpc07wxa0k].[none:APT_ICAO:nk]</cols>
+        <show-full-range>
+          <column>[federated.0luz1ym0uj2za812tovpc07wxa0k].[Minutos Retraso (agrupación)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{B33E7A1D-119A-4E67-AB5B-11052BAF9028}' />
+    </worksheet>
+    <worksheet name='vuelos por mes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Estacionalidad de vuelos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='num vuelos por num de mes' name='federated.1dl1dna1l4pn8f1ccec690kj1tzc' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1dl1dna1l4pn8f1ccec690kj1tzc'>
+            <column caption='Mes' datatype='integer' name='[mes]' role='dimension' type='ordinal'>
+              <aliases>
+                <alias key='1' value='Enero' />
+                <alias key='2' value='Febrero' />
+                <alias key='3' value='Marzo' />
+                <alias key='4' value='Abil' />
+                <alias key='5' value='Mayo' />
+                <alias key='6' value='Junio' />
+                <alias key='7' value='Julio' />
+                <alias key='8' value='Agosto' />
+                <alias key='9' value='Septiembre' />
+                <alias key='10' value='Octubre' />
+                <alias key='11' value='Noviembre' />
+                <alias key='12' value='Diciembre' />
+              </aliases>
+            </column>
+            <column-instance column='[mes]' derivation='None' name='[none:mes:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[vuelos_iberia]' derivation='Sum' name='[sum:vuelos_iberia:qk]' pivot='key' type='quantitative' />
+            <column caption='Vuelos Iberia' datatype='integer' name='[vuelos_iberia]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7911050319671631' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1dl1dna1l4pn8f1ccec690kj1tzc].[sum:vuelos_iberia:qk]</rows>
+        <cols>[federated.1dl1dna1l4pn8f1ccec690kj1tzc].[none:mes:ok]</cols>
+      </table>
+      <simple-id uuid='{E9294581-1045-4609-AC63-D1317D40A432}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='01 - Contexto proyecto'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/2.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/2.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{804ACB38-3EBA-4D90-96D3-8F1019543990}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='02 - Contexto de mercado'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/3.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/3.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{B72CA398-4670-4243-B0A7-74741A0573A1}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='03 - Operativa diaria'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='7' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/4.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='42639' id='3' name='Distribución horaria de vuelos' w='56563' x='33672' y='54306' />
+        <zone h='38750' id='6' name='vuelos por mes' w='55859' x='33750' y='14028' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='900' minheight='900' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='12' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='11' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='7' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/4.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='279' h='38750' id='6' is-fixed='true' name='vuelos por mes' w='55859' x='33750' y='14028'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='42639' id='3' is-fixed='true' name='Distribución horaria de vuelos' w='56563' x='33672' y='54306'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{BB2B0623-5E4A-4B4F-ACD8-60FB8DE4CEB1}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='04 - Análisis de rutas'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='7' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/5.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='57917' id='5' name='frecuencia rutas' w='89766' x='5391' y='39583' />
+        <zone h='30278' id='6' name='frecuencia rutas' pane-specification-id='0' param='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]' type-v2='color' w='10938' x='84141' y='37778' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='12' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='11' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='7' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/5.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='57917' id='5' is-fixed='true' name='frecuencia rutas' w='89766' x='5391' y='39583'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='30278' id='6' name='frecuencia rutas' pane-specification-id='0' param='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]' type-v2='color' w='10938' x='84141' y='37778'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{885108DB-A2F0-4BD6-8D65-589496AC6263}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='05 - Aeropuertos y retrasos'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='11' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='10' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/6.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='76389' id='5' name='top5 aeropuertos' w='34297' x='3984' y='16806' />
+        <zone h='35972' id='8' name='Causas retraso' w='50391' x='39297' y='57639' />
+        <zone h='16389' id='9' name='Causas retraso' pane-specification-id='0' param='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]' type-v2='color' w='10938' x='88750' y='56250' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='950' minheight='950' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='15' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='14' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='10' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/6.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='76389' id='5' is-fixed='true' name='top5 aeropuertos' w='34297' x='3984' y='16806'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='259' h='35972' id='8' is-fixed='true' name='Causas retraso' w='50391' x='39297' y='57639'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='16389' id='9' name='Causas retraso' pane-specification-id='0' param='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]' type-v2='color' w='10938' x='88750' y='56250'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F54CCEFB-7FCD-4113-A2BD-92D286230335}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='06 - Matriz de rutas'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/7.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/7.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C3139536-D1BC-4B89-95CD-DD20CA188936}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='07 - Clasificación'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/8.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/8.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{803A6822-7584-4F01-A2A5-892339A6A52F}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='08 - Rutas optimizar'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/9.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='71806' id='5' name='Mapa optimizar' w='50547' x='43828' y='20139' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='9' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='8' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/9.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='71806' id='5' is-fixed='true' name='Mapa optimizar' w='50547' x='43828' y='20139'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{C8E91E0A-576C-491B-A9A9-A329D8734BF2}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='09 - Conclusiones y recomendaciones'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/10.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/10.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{242AEF5D-1974-4F15-B203-1366DC8B7DBD}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='10 - Fin'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/11.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/11.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{618A9F9D-0A4A-46C5-AA12-7F3026477058}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Portada'>
+      <style />
+      <size maxheight='720' maxwidth='1280' minheight='720' minwidth='1280' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97778' id='3' is-centered='0' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/1.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97778' id='7' param='vert' type-v2='layout-flow' w='98750' x='625' y='1111'>
+                <zone fixed-size='280' h='97778' id='3' is-centered='0' is-fixed='true' param='/Users/jbp/Downloads/Análisis AB · Experiencia Digital del Cliente (1)/1.png' type-v2='bitmap' w='98750' x='625' y='1111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CABAD062-7339-428B-B7C1-998D77BBB66D}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='260'>
+    <window class='worksheet' name='Distribución horaria de vuelos'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3C74F413-8745-4892-A6F7-6709B01730E6}' />
+    </window>
+    <window class='worksheet' name='Paises'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{480786DF-E3C5-48DA-BD55-495B65E11953}' />
+    </window>
+    <window class='worksheet' name='Paises (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ED65D411-FB45-4EEF-851D-78E9635CD3E2}' />
+    </window>
+    <window class='worksheet' name='frecuencia rutas'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card pane-specification-id='0' param='[federated.1ucnps70rzdzcc14wxfud0kfrddq].[none:Calculation_3981242123366400:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{C68B851C-9F67-4F23-BC41-772AE197C7F3}' />
+    </window>
+    <window class='worksheet' name='vuelos por mes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{BE35EBE1-C3D5-47DB-B63A-FACFBEB1D2B0}' />
+    </window>
+    <window class='worksheet' name='top5 aeropuertos'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{323CA438-70A7-41EC-8F58-51D39EBF6403}' />
+    </window>
+    <window class='worksheet' name='Estacionalidad'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{810A7E7F-59FA-431B-9EE6-E588480EEA96}' />
+    </window>
+    <window class='worksheet' name='Causas retraso'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card param='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]' show-morefewerbutton='false' type='filter' />
+            <card pane-specification-id='0' param='[federated.0fvnv2s0deqvw71c5yf9g0r6lehl].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{476947A9-D2D9-4DDC-8C73-AEEC57759D40}' />
+    </window>
+    <window class='worksheet' name='Mapa optimizar'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1C860925-987B-448C-B947-46909F31C26A}' />
+    </window>
+    <window class='dashboard' name='Portada'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{C21A2EB5-8B8F-49A1-ACB8-19FF1AD0C14C}' />
+    </window>
+    <window class='dashboard' name='01 - Contexto proyecto'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{549B8AC4-8476-4456-A8F1-16D87916ACC3}' />
+    </window>
+    <window class='dashboard' name='02 - Contexto de mercado'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{75626C6D-9DF8-4502-ADD6-61DAD6EE16B7}' />
+    </window>
+    <window class='dashboard' name='03 - Operativa diaria'>
+      <viewpoints>
+        <viewpoint name='Distribución horaria de vuelos'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='vuelos por mes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='7' />
+      <simple-id uuid='{FF95E1AE-FA81-4268-AA18-9992E6E83F55}' />
+    </window>
+    <window class='dashboard' maximized='true' name='04 - Análisis de rutas'>
+      <viewpoints>
+        <viewpoint name='frecuencia rutas'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='7' />
+      <simple-id uuid='{21082A7E-9E22-45A0-8D03-C582BA89CFCD}' />
+    </window>
+    <window class='dashboard' name='05 - Aeropuertos y retrasos'>
+      <viewpoints>
+        <viewpoint name='Causas retraso'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='top5 aeropuertos'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='10' />
+      <simple-id uuid='{BA9C1DA5-3A53-4F80-8881-A39CF839A340}' />
+    </window>
+    <window class='dashboard' name='06 - Matriz de rutas'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{659A1F6F-BBBA-4333-9DD9-98542F24D988}' />
+    </window>
+    <window class='dashboard' name='07 - Clasificación'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{957AB4E8-E484-4432-8BE0-130B3601D1B1}' />
+    </window>
+    <window class='dashboard' name='08 - Rutas optimizar'>
+      <viewpoints>
+        <viewpoint name='Mapa optimizar'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{B720644A-5EB8-4BEA-A3A3-489706C07C50}' />
+    </window>
+    <window class='dashboard' name='09 - Conclusiones y recomendaciones'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{3269A9D4-B4E3-4428-8125-985823765B3B}' />
+    </window>
+    <window class='dashboard' name='10 - Fin'>
+      <viewpoints />
+      <active id='3' />
+      <simple-id uuid='{6A8EC4EC-ED2B-441C-BE2A-8F0A13766BD3}' />
+    </window>
+  </windows>
+  <_.fcp.VizExtensions.true...referenced-extensions>
+    <_.fcp.VizExtensions.true...referenced-extension>
+      <manifest manifest-version='0.1'>
+        <worksheet-extension extension-version='1.0.0' id='com.ladataviz.extension.donut'>
+          <default-locale>en_US</default-locale>
+          <name resource-id='name' />
+          <description>Donut</description>
+          <author email='tristan@ladataviz.com' name='LaDataViz' organization='LaDataViz' website='https://www.ladataviz.com' />
+          <min-api-version>1.11</min-api-version>
+          <source-location>
+            <url>https://partner-extensions.tableauusercontent.com/viz/ladataviz/all/donut.html</url>
+          </source-location>
+          <icon />
+          <context-menu>
+            <configure-context-menu-item />
+          </context-menu>
+          <encoding id='sections'>
+            <display-name>Sections</display-name>
+            <role-spec>
+              <role-type>discrete-dimension</role-type>
+            </role-spec>
+            <fields max-count='1' />
+            <encoding-icon token='level' />
+          </encoding>
+          <encoding id='values'>
+            <display-name>Angle</display-name>
+            <role-spec>
+              <role-type>continuous-measure</role-type>
+            </role-spec>
+            <fields max-count='1' />
+            <encoding-icon token='size' />
+          </encoding>
+          <encoding id='color'>
+            <display-name>Color</display-name>
+            <role-spec>
+              <role-type>continuous-measure</role-type>
+              <role-type>discrete-dimension</role-type>
+            </role-spec>
+            <fields max-count='1' />
+            <encoding-icon token='color' />
+            <tooltip resource-id='tooltip-color'>Add a color to the radar</tooltip>
+          </encoding>
+          <encoding id='kpi'>
+            <display-name>KPI</display-name>
+            <role-spec>
+              <role-type>continuous-measure</role-type>
+              <role-type>discrete-measure</role-type>
+            </role-spec>
+            <fields max-count='1' />
+            <encoding-icon token='favorite' />
+          </encoding>
+        </worksheet-extension>
+        <resources>
+          <resource id='name'>
+            <text locale='en_US'>Donut</text>
+          </resource>
+        </resources>
+      </manifest>
+      <referenced-views>
+        <referenced-view instances='1' viewId='Estacionalidad' />
+      </referenced-views>
+    </_.fcp.VizExtensions.true...referenced-extension>
+  </_.fcp.VizExtensions.true...referenced-extensions>
+</workbook>

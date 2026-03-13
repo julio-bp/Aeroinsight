@@ -1,0 +1,3 @@
+aeropuerto_origen,aeropuerto_destino,num_vuelos,lat_origen,lon_origen,lat_destino,lon_destino
+EGLL,LEMD,1701,51.4775,-0.4614,40.4719,-3.5626
+LPPT,LEMD,1073,38.7813,-9.1359,40.4719,-3.5626

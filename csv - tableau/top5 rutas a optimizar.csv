@@ -1,0 +1,6 @@
+origin,destination,ruta,vuelos_ruta,retraso_medio_horas
+LEMD,EHAM,"LEMD - EHAM",194,42.23
+LEMD,EGLL,"LEMD - EGLL",1658,39.00
+LEMD,LPPT,"LEMD - LPPT",799,21.91
+LEMD,EGKK,"LEMD - EGKK",128,21.78
+LEMD,LGAV,"LEMD - LGAV",173,20.81
